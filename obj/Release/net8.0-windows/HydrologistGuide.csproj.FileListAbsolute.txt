@@ -1,0 +1,14 @@
+C:\Users\nadya\source\repos\HydrologistGuide\HydrologistGuide\bin\Release\net8.0-windows\HydrologistGuide.exe
+C:\Users\nadya\source\repos\HydrologistGuide\HydrologistGuide\bin\Release\net8.0-windows\HydrologistGuide.deps.json
+C:\Users\nadya\source\repos\HydrologistGuide\HydrologistGuide\bin\Release\net8.0-windows\HydrologistGuide.runtimeconfig.json
+C:\Users\nadya\source\repos\HydrologistGuide\HydrologistGuide\bin\Release\net8.0-windows\HydrologistGuide.dll
+C:\Users\nadya\source\repos\HydrologistGuide\HydrologistGuide\bin\Release\net8.0-windows\HydrologistGuide.pdb
+C:\Users\nadya\source\repos\HydrologistGuide\HydrologistGuide\obj\Release\net8.0-windows\HydrologistGuide.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nadya\source\repos\HydrologistGuide\HydrologistGuide\obj\Release\net8.0-windows\HydrologistGuide.AssemblyInfoInputs.cache
+C:\Users\nadya\source\repos\HydrologistGuide\HydrologistGuide\obj\Release\net8.0-windows\HydrologistGuide.AssemblyInfo.cs
+C:\Users\nadya\source\repos\HydrologistGuide\HydrologistGuide\obj\Release\net8.0-windows\HydrologistGuide.csproj.CoreCompileInputs.cache
+C:\Users\nadya\source\repos\HydrologistGuide\HydrologistGuide\obj\Release\net8.0-windows\HydrologistGuide.dll
+C:\Users\nadya\source\repos\HydrologistGuide\HydrologistGuide\obj\Release\net8.0-windows\refint\HydrologistGuide.dll
+C:\Users\nadya\source\repos\HydrologistGuide\HydrologistGuide\obj\Release\net8.0-windows\HydrologistGuide.pdb
+C:\Users\nadya\source\repos\HydrologistGuide\HydrologistGuide\obj\Release\net8.0-windows\HydrologistGuide.genruntimeconfig.cache
+C:\Users\nadya\source\repos\HydrologistGuide\HydrologistGuide\obj\Release\net8.0-windows\ref\HydrologistGuide.dll

@@ -1,0 +1,22 @@
+[
+  {
+    "Id": "3ea7e107-07b9-4cdf-ad26-8dee167fbff9",
+    "Name": "\u0445\u0443\u0439",
+    "LengthKm": 25,
+    "FlowsIntoName": "\u0432 \u043F\u0438\u0437\u0434\u0443",
+    "MouthType": 0,
+    "AnnualRunoffKm3": 10,
+    "BasinAreaKm2": 10,
+    "ParentRiverId": null
+  },
+  {
+    "Id": "969544b7-449e-4a64-bf78-424b4cb70658",
+    "Name": "\u0432\u043E\u043B\u0433\u0430",
+    "LengthKm": 67,
+    "FlowsIntoName": "\u043A\u0443\u0434\u0430-\u0442\u043E",
+    "MouthType": 0,
+    "AnnualRunoffKm3": 6,
+    "BasinAreaKm2": 6,
+    "ParentRiverId": "3ea7e107-07b9-4cdf-ad26-8dee167fbff9"
+  }
+]
